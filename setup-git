@@ -1,0 +1,16 @@
+PS C:\Users\taiba\Desktop\laravel-user-crud> git remote -v
+fatal: not a git repository (or any of the parent directories): .git
+PS C:\Users\taiba\Desktop\laravel-user-crud> git remote add origin https://github.com/webmaster1897/Process-Images-Laravel.git
+fatal: not a git repository (or any of the parent directories): .git
+PS C:\Users\taiba\Desktop\laravel-user-crud> git init
+
+ git remote add origin https://github.com/webmaster1897/Process-Images-Laravel.git
+
+ git add .
+
+ git commit -m "first commit"
+
+
+ git branch -M main
+
+ git push -u origin main
